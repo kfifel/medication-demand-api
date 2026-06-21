@@ -1,0 +1,16 @@
+product_id,name,category,unit_price
+MED001,Paracetamol 500mg,Analgesic,2.5
+MED002,Ibuprofen 400mg,Analgesic,3.2
+MED003,Amoxicillin 500mg,Antibiotic,8.75
+MED004,Omeprazole 20mg,Gastrointestinal,5.4
+MED005,Metformin 850mg,Diabetes,4.1
+MED006,Atorvastatin 20mg,Cardiovascular,12.3
+MED007,Salbutamol Inhaler,Respiratory,15.8
+MED008,Cetirizine 10mg,Antihistamine,3.9
+MED009,Aspirin 100mg,Cardiovascular,1.8
+MED010,Vitamin D3 1000IU,Supplement,6.5
+MED011,Losartan 50mg,Cardiovascular,9.2
+MED012,Azithromycin 250mg,Antibiotic,11.5
+MED013,Insulin Glargine,Diabetes,45.0
+MED014,Hydrocortisone Cream,Dermatology,7.25
+MED015,Multivitamin Complex,Supplement,8.0
